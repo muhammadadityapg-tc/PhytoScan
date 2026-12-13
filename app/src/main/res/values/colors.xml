@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Botanical Emerald -->
+    <color name="emerald_primary">#1B5E20</color>
+    <color name="emerald_dark">#0D3B12</color>
+    <color name="emerald_light">#E8F5E9</color>
+    <color name="emerald_accent">#2E7D32</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="bg_canvas">#F4F7F5</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="stroke_subtle">#DCE5DF</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#14241B</color>
+    <color name="text_secondary">#52665A</color>
+    <color name="text_muted">#83968A</color>
+
+    <!-- Status Badges -->
+    <color name="status_healthy_bg">#E6F4EA</color>
+    <color name="status_healthy_text">#137333</color>
+    <color name="status_warning_bg">#FEF7E0</color>
+    <color name="status_warning_text">#B06000</color>
+    <color name="status_danger_bg">#FCE8E6</color>
+    <color name="status_danger_text">#C5221F</color>
+</resources>
