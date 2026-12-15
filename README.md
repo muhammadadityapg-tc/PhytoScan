@@ -1,4 +1,4 @@
-# PhytoScan — Deteksi Penyakit Daun Kentang Berbasis AI On-Device
+# PhytoScan — Deteksi Penyakit Daun Kentang Berbasis Android
 
 **PhytoScan** adalah aplikasi Android berbasis kecerdasan buatan (*on-device AI*) untuk mendeteksi kondisi kesehatan daun tanaman kentang (*Solanum tuberosum*) secara lokal tanpa memerlukan koneksi internet.
 
